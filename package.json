@@ -11,15 +11,15 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/DenMinzalirov/lp13.git"
+    "url": "git+https://github.com/DenMinzalirov/lp21.git"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/DenMinzalirov/lp13/issues"
+    "url": "https://github.com/DenMinzalirov/lp21/issues"
   },
-  "homepage": "https://github.com/DenMinzalirov/lp13#readme",
+  "homepage": "https://github.com/DenMinzalirov/lp21#readme",
   "dependencies": {
     "apuesta-cloud-landing-utils": "^1.0.4"
   },
